@@ -1,0 +1,119 @@
+# Free Telegram & Discord Bot Hosting (BotSlots, 2026)
+
+Run a Telegram or Discord bot 24/7 from a web panel. Upload one Python file, press Start, and BotSlots keeps it online, writes the logs and restarts the bot when it crashes. No VPS, no card for the free slot, nothing to install on your PC.
+
+[![price: free](https://img.shields.io/badge/price-free-2ea44f)](https://chator.space/register?plan=free)
+[![Telegram bots](https://img.shields.io/badge/Telegram-bots-26A5E4?logo=telegram&logoColor=white)](https://chator.space/)
+[![Discord bots](https://img.shields.io/badge/Discord-bots-5865F2?logo=discord&logoColor=white)](https://chator.space/)
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://chator.space/)
+
+Site: **https://chator.space** · Ready bots: **https://chator.space/store** · Guides: **https://chator.space/blog** · Telegram channel: **https://t.me/botslots_chator**
+
+The site is in English and Russian. This README also has a Russian version: [README.ru.md](README.ru.md).
+
+## What the free plan gives you
+
+- **1 bot slot** on your account
+- **128 MB RAM**
+- A **30 minute test run** right after you create the slot
+- Then three daily windows in UTC: **02:00 to 05:00**, **09:00 to 12:00**, **17:00 to 20:00**
+- No credit card
+- Your files stay on the slot when the window ends
+
+The free plan is enough to test a bot and to run small bots that answer a few people a day. For a bot that has to be online all the time, paid plans start at **1.28 USDT per month** (130 RUB by card or SBP from Russia).
+
+## What you can host
+
+- Telegram bots on **aiogram 3**, **python-telegram-bot**, **Telethon**
+- Discord bots on **discord.py**
+- Any Python script that has to stay running: a poller, a notifier, a small API
+
+Dependencies from `requirements.txt` install on the slot. The token lives on the server and never reaches the browser.
+
+## Start in 5 minutes
+
+1. **Create the bot and get the token.** Telegram: talk to [@BotFather](https://t.me/BotFather), send `/newbot`, copy the token. Discord: Developer Portal, New Application, Bot, Reset Token. Both steps with screenshots: [chator.space/blog/create-telegram-bot](https://chator.space/blog/botfather), [chator.space/blog/discord-bot-token](https://chator.space/blog/discord-bot-token).
+2. **Create a free slot** at [chator.space/register?plan=free](https://chator.space/register?plan=free). Pick a name, for example `my-aiogram-bot`.
+3. **Upload your file** in the panel, or pick a ready bot from the [Bot Store](https://chator.space/store) and deploy it with one click.
+4. **Press Start** and watch the log window. Every update and every restart shows up there in real time.
+5. If the bot crashes at night, the panel tries a restart **within about 5 seconds** and writes the reason to the log.
+
+Step by step for a first aiogram 3 bot: [chator.space/start](https://chator.space/start).
+
+## Bot Store: 15 ready bots
+
+No code needed for these. Pick a template, paste your bot token, and it runs in your slot about 10 seconds later. Most templates are pure Python with no packages; the Discord bots install discord.py by themselves.
+
+| Bot | What it does |
+|-----|--------------|
+| Broadcast Bot | people `/start` to subscribe, you `/send` one message to every subscriber, blocked users are skipped |
+| Captcha Bot | new group members press a button within 120 seconds or get removed |
+| Cleaner Bot | deletes messages with links or banned words in a Telegram group |
+| Discord Guard Bot | deletes banned words and links, `!mute`, `!kick`, `!purge` in Discord |
+| Welcome Bot | greets new group members by name, `/setwelcome` sets the text |
+| FAQ Bot | answers keywords from a list you write, `/add question \| answer` |
+| RSS to Channel | posts new items from an RSS or Atom feed to your channel |
+| Reminder Bot | `/remind 10m text`, reminders survive restarts |
+| Poll Bot | `/poll Question \| Option 1 \| Option 2` posts a native poll |
+| Echo Bot | hello-world bot, answers any text, `/ping` |
+| Crypto Ticker | `/price btc,ton` live prices, optional hourly channel digest |
+| Uptime Watcher | alerts your chat when a site goes down or recovers |
+| Mirror Bot | copies new posts from one chat to another, `/mirror FROM TO` |
+| Support Inbox | forwards user questions to you, reply to answer |
+| Discord Ping Bot | `!ping` answers pong with the latency |
+
+## Plans
+
+| Plan | Price | RAM | What it is for |
+|------|-------|-----|----------------|
+| Free | 0 | 128 MB | Test run and the three daily windows, 1 slot |
+| Starter | 1.28 USDT / 130 RUB per month | 256 MB | One bot: commands, answers, Telegram polling |
+| Pro | 2.41 USDT / 245 RUB per month | 512 MB | aiogram or Telethon, a small database, several libraries |
+| Ultra | 3.84 USDT / 390 RUB per month | 1 GB | AI answers, pictures, big files, many people at once |
+
+One plan covers one slot. Pay by USDT through @CryptoBot, or by card and SBP from Russia. Top up the balance and slots renew from it, or pay one invoice at a time. When the month ends and you do nothing, the slot stops. Your files stay.
+
+## BotSlots vs a cheap VPS
+
+| | BotSlots | Cheap VPS |
+|---|---|---|
+| Getting online | Sign up, name the bot, upload one file. Minutes | Install Python, dependencies, a systemd unit. An evening |
+| Crash at 4am | Restart attempt within seconds, reason in the log | You set up restarts and maintain them |
+| Watching the bot | Live logs in the browser, refreshed every 3 seconds | SSH and `journalctl` |
+| Paying | Top up once, slots renew themselves | Card, and you redo setup after a reinstall |
+| Price | From 1.28 USDT per month | $2.50 to $7.00 for the same 512 MB, plus your time |
+
+A VPS gives you full control and any language. Pick it when you need root, root-only packages or a language other than Python. Pick BotSlots when you want the bot online without managing a server.
+
+## Honest limits
+
+- The free plan has **one slot** and **128 MB**, and it runs only in the three UTC windows.
+- BotSlots runs **Python** bots. There is no Node.js runtime.
+- Paying does not remove the memory limit; it raises it by plan.
+- The panel is in English and Russian.
+- No affiliate links, no hidden fees. Prices are on the site.
+
+## FAQ
+
+**Is the free plan really free?** Yes. 128 MB, one slot, no card. The bot runs a 30 minute test right away, then in three daily windows (02 to 05, 09 to 12, 17 to 20 UTC).
+
+**Will my bot lose its files when the free window ends?** No. Files stay on the slot. The bot starts again in the next window, or when you move to a paid plan.
+
+**Which Python version?** Python 3.12 on the slot. Packages from `requirements.txt` install at start.
+
+**My bot is offline and I do not know why.** Open the log window in the panel. For the common errors (401, 403, 409, 429, missing intents, a wrong token) there is a free step by step fixer: [chator.space/fix](https://chator.space/fix).
+
+**Where are the guides?** Over 100 articles in English and Russian: [chator.space/blog](https://chator.space/blog). Recent ones: download a file with getFile, send a photo with sendPhoto, get a user's profile photo with getUserProfilePhotos, Discord slash command permissions, welcome messages.
+
+## Links
+
+- Site: https://chator.space
+- Free slot: https://chator.space/register?plan=free
+- Bot Store: https://chator.space/store
+- Blog: https://chator.space/blog
+- Error fixer: https://chator.space/fix
+- Telegram channel: https://t.me/botslots_chator
+- Dev.to: https://dev.to/mamalubitlal
+- Bot templates on GitHub: https://github.com/mamalubitlal/bot-templates
+
+If this repo helped you start a bot, star it. It helps other bot developers find BotSlots.
