@@ -22,7 +22,7 @@ The site is in English and Russian. This README also has a Russian version: [REA
 - No credit card
 - Your files stay on the slot when the window ends
 
-The free plan is enough to test a bot and to run small bots that answer a few people a day. For a bot that has to be online all the time, paid plans start at **1.28 USDT per month** (130 RUB by card or SBP from Russia).
+The free plan is enough to test a bot and to run small bots that answer a few people a day. For a bot that has to be online all the time, paid plans start at **0.45 USDT per month** (45 RUB by card or SBP from Russia).
 
 ## What you can host
 
@@ -69,9 +69,9 @@ No code needed for these. Pick a template, paste your bot token, and it runs in 
 | Plan | Price | RAM | What it is for |
 |------|-------|-----|----------------|
 | Free | 0 | 128 MB | Test run and the three daily windows, 1 slot |
-| Starter | 1.28 USDT / 130 RUB per month | 256 MB | One bot: commands, answers, Telegram polling |
-| Pro | 2.41 USDT / 245 RUB per month | 512 MB | aiogram or Telethon, a small database, several libraries |
-| Ultra | 3.84 USDT / 390 RUB per month | 1 GB | AI answers, pictures, big files, many people at once |
+| Starter | 0.45 USDT / 45 RUB per month | 256 MB | One bot: commands, answers, Telegram polling |
+| Pro | 0.89 USDT / 89 RUB per month | 512 MB | aiogram or Telethon, a small database, several libraries |
+| Ultra | 1.39 USDT / 139 RUB per month | 1 GB | AI answers, pictures, big files, many people at once |
 
 One plan covers one slot. Pay by USDT through @CryptoBot, or by card and SBP from Russia. Top up the balance and slots renew from it, or pay one invoice at a time. When the month ends and you do nothing, the slot stops. Your files stay.
 
@@ -83,7 +83,7 @@ One plan covers one slot. Pay by USDT through @CryptoBot, or by card and SBP fro
 | Crash at 4am | Restart attempt within seconds, reason in the log | You set up restarts and maintain them |
 | Watching the bot | Live logs in the browser, refreshed every 3 seconds | SSH and `journalctl` |
 | Paying | Top up once, slots renew themselves | Card, and you redo setup after a reinstall |
-| Price | From 1.28 USDT per month | $2.50 to $7.00 for the same 512 MB, plus your time |
+| Price | From 0.45 USDT per month | $2.50 to $7.00 for the same 512 MB, plus your time |
 
 A VPS gives you full control and any language. Pick it when you need root, root-only packages or a language other than Python. Pick BotSlots when you want the bot online without managing a server.
 
