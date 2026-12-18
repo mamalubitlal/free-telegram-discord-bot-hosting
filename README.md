@@ -105,7 +105,7 @@ A VPS gives you full control and any language. Pick it when you need root, root-
 
 **My bot is offline and I do not know why.** Open the log window in the panel. For the common errors (401, 403, 409, 429, missing intents, a wrong token) there is a free step by step fixer: [chator.space/fix](https://chator.space/fix).
 
-**Where are the guides?** Over 100 articles in English and Russian: [chator.space/blog](https://chator.space/blog). Recent ones: Telegram Web App button and initData check, Discord slash command options and autocomplete, send a voice message with sendVoice, download a file with getFile, send a photo with sendPhoto, get a user's profile photo with getUserProfilePhotos, Discord slash command permissions, welcome messages.
+**Where are the guides?** Over 100 articles in English and Russian: [chator.space/blog](https://chator.space/blog). Recent ones: Discord bot threads from a message, Telegram Web App button and initData check, Discord slash command options and autocomplete, send a voice message with sendVoice, download a file with getFile, send a photo with sendPhoto, get a user's profile photo with getUserProfilePhotos, Discord slash command permissions, welcome messages.
 
 ## Links
 
