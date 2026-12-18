@@ -11,6 +11,8 @@
 
 English version: [README.md](README.md).
 
+![Главная страница BotSlots](docs/home.png)
+
 ## Что даёт бесплатный план
 
 - **1 слот** для бота на аккаунт
