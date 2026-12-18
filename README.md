@@ -11,6 +11,8 @@ Site: **https://chator.space** · Ready bots: **https://chator.space/store** · 
 
 The site is in English and Russian. This README also has a Russian version: [README.ru.md](README.ru.md).
 
+![BotSlots home page](docs/home.png)
+
 ## What the free plan gives you
 
 - **1 bot slot** on your account
