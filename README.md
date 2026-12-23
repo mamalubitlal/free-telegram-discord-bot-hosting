@@ -2,12 +2,12 @@
 
 Run a Telegram or Discord bot 24/7 from a web panel. Upload one Python file, press Start, and BotSlots keeps it online, writes the logs and restarts the bot when it crashes. No VPS, no card for the free slot, nothing to install on your PC.
 
-[![price: free](https://img.shields.io/badge/price-free-2ea44f)](https://chator.space/register?plan=free)
+[![price: free](https://img.shields.io/badge/price-free-2ea44f)](https://chator.space/register?plan=free&utm_source=github&utm_medium=readme&utm_campaign=free-hosting)
 [![Telegram bots](https://img.shields.io/badge/Telegram-bots-26A5E4?logo=telegram&logoColor=white)](https://chator.space/)
 [![Discord bots](https://img.shields.io/badge/Discord-bots-5865F2?logo=discord&logoColor=white)](https://chator.space/)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://chator.space/)
 
-Site: **https://chator.space** · Ready bots: **https://chator.space/store** · Guides: **https://chator.space/blog** · Telegram channel: **https://t.me/botslots_chator**
+Site: **https://chator.space/?utm_source=github&utm_medium=readme&utm_campaign=free-hosting** · Ready bots: **https://chator.space/store** · Guides: **https://chator.space/blog** · Telegram channel: **https://t.me/botslots_chator**
 
 The site is in English and Russian. This README also has a Russian version: [README.ru.md](README.ru.md).
 
@@ -35,7 +35,7 @@ Dependencies from `requirements.txt` install on the slot. The token lives on the
 ## Start in 5 minutes
 
 1. **Create the bot and get the token.** Telegram: talk to [@BotFather](https://t.me/BotFather), send `/newbot`, copy the token. Discord: Developer Portal, New Application, Bot, Reset Token. Both steps with screenshots: [chator.space/blog/create-telegram-bot](https://chator.space/blog/botfather), [chator.space/blog/discord-bot-token](https://chator.space/blog/discord-bot-token).
-2. **Create a free slot** at [chator.space/register?plan=free](https://chator.space/register?plan=free). Pick a name, for example `my-aiogram-bot`.
+2. **Create a free slot** at [chator.space/register?plan=free](https://chator.space/register?plan=free&utm_source=github&utm_medium=readme&utm_campaign=free-hosting). Pick a name, for example `my-aiogram-bot`.
 3. **Upload your file** in the panel, or pick a ready bot from the [Bot Store](https://chator.space/store) and deploy it with one click.
 4. **Press Start** and watch the log window. Every update and every restart shows up there in real time.
 5. If the bot crashes at night, the panel tries a restart **within about 5 seconds** and writes the reason to the log.
@@ -109,8 +109,8 @@ A VPS gives you full control and any language. Pick it when you need root, root-
 
 ## Links
 
-- Site: https://chator.space
-- Free slot: https://chator.space/register?plan=free
+- Site: https://chator.space/?utm_source=github&utm_medium=readme&utm_campaign=free-hosting
+- Free slot: https://chator.space/register?plan=free&utm_source=github&utm_medium=readme&utm_campaign=free-hosting
 - Bot Store: https://chator.space/store
 - Blog: https://chator.space/blog
 - Error fixer: https://chator.space/fix
