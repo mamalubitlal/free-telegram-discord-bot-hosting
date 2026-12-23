@@ -2,12 +2,12 @@
 
 Запустите Telegram или Discord бота на сервере 24/7 через веб-панель. Загрузите один файл на Python, нажмите «Старт», и BotSlots держит бота онлайн, пишет логи и перезапускает его после падения. Без VPS, без карты для бесплатного слота, ничего не нужно ставить на свой компьютер.
 
-[![цена: бесплатно](https://img.shields.io/badge/%D1%86%D0%B5%D0%BD%D0%B0-%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE-2ea44f)](https://chator.space/ru/register?plan=free)
+[![цена: бесплатно](https://img.shields.io/badge/%D1%86%D0%B5%D0%BD%D0%B0-%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE-2ea44f)](https://chator.space/ru/register?plan=free&utm_source=github&utm_medium=readme&utm_campaign=free-hosting-ru)
 [![Telegram боты](https://img.shields.io/badge/Telegram-%D0%B1%D0%BE%D1%82%D1%8B-26A5E4)](https://chator.space/ru/)
 [![Discord боты](https://img.shields.io/badge/Discord-%D0%B1%D0%BE%D1%82%D1%8B-5865F2)](https://chator.space/ru/)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB)](https://chator.space/ru/)
 
-Сайт: **https://chator.space/ru/** · Готовые боты: **https://chator.space/ru/store** · Статьи: **https://chator.space/ru/blog/** · Канал в Telegram: **https://t.me/botslots_chator**
+Сайт: **https://chator.space/ru/?utm_source=github&utm_medium=readme&utm_campaign=free-hosting-ru** · Готовые боты: **https://chator.space/ru/store** · Статьи: **https://chator.space/ru/blog/** · Канал в Telegram: **https://t.me/botslots_chator**
 
 English version: [README.md](README.md).
 
@@ -35,7 +35,7 @@ English version: [README.md](README.md).
 ## Запуск за 5 минут
 
 1. **Создайте бота и возьмите токен.** Telegram: [@BotFather](https://t.me/BotFather), команда `/newbot`, скопируйте токен. Discord: Developer Portal, New Application, Bot, Reset Token. Пошагово со скриншотами: [chator.space/ru/blog/botfather](https://chator.space/ru/blog/botfather), [chator.space/ru/blog/discord-bot-token](https://chator.space/ru/blog/discord-bot-token).
-2. **Создайте бесплатный слот** на [chator.space/ru/register?plan=free](https://chator.space/ru/register?plan=free). Задайте имя, например `my-aiogram-bot`.
+2. **Создайте бесплатный слот** на [chator.space/ru/register?plan=free](https://chator.space/ru/register?plan=free&utm_source=github&utm_medium=readme&utm_campaign=free-hosting-ru). Задайте имя, например `my-aiogram-bot`.
 3. **Загрузите файл** в панели или выберите готового бота из [Bot Store](https://chator.space/ru/store) и запустите его одной кнопкой.
 4. **Нажмите «Старт»** и смотрите окно логов. Каждый апдейт и каждый перезапуск видны там в реальном времени.
 5. Если бот упал ночью, панель пытается перезапустить его **за 5 секунд** и пишет причину в лог.
@@ -109,8 +109,8 @@ VPS даёт полный контроль и любой язык. Берите 
 
 ## Ссылки
 
-- Сайт: https://chator.space/ru/
-- Бесплатный слот: https://chator.space/ru/register?plan=free
+- Сайт: https://chator.space/ru/?utm_source=github&utm_medium=readme&utm_campaign=free-hosting-ru
+- Бесплатный слот: https://chator.space/ru/register?plan=free&utm_source=github&utm_medium=readme&utm_campaign=free-hosting-ru
 - Bot Store: https://chator.space/ru/store
 - Статьи: https://chator.space/ru/blog/
 - Разбор ошибок: https://chator.space/ru/fix
