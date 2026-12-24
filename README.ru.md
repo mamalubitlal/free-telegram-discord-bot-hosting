@@ -34,6 +34,8 @@ English version: [README.md](README.md).
 
 ## Запуск за 5 минут
 
+0. **Токена ещё нет? Нажмите одну кнопку.** [Зарегистрируйтесь](https://chator.space/ru/register?plan=free&utm_source=github&utm_medium=readme&utm_campaign=free-hosting-ru) и нажмите кнопку демо в панели: бот запустится без токена и без загрузки кода. Лог начнёт заполняться раз в минуту: память самого слота, время работы и свободное место. Это тот же systemd и тот же лимит 128 МБ, что и у обычного бота.
+
 1. **Создайте бота и возьмите токен.** Telegram: [@BotFather](https://t.me/BotFather), команда `/newbot`, скопируйте токен. Discord: Developer Portal, New Application, Bot, Reset Token. Пошагово со скриншотами: [chator.space/ru/blog/botfather](https://chator.space/ru/blog/botfather), [chator.space/ru/blog/discord-bot-token](https://chator.space/ru/blog/discord-bot-token).
 2. **Создайте бесплатный слот** на [chator.space/ru/register?plan=free](https://chator.space/ru/register?plan=free&utm_source=github&utm_medium=readme&utm_campaign=free-hosting-ru). Задайте имя, например `my-aiogram-bot`.
 3. **Загрузите файл** в панели или выберите готового бота из [Bot Store](https://chator.space/ru/store) и запустите его одной кнопкой.
